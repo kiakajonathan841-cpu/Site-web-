@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Université Les Lumières — Apprendre, chercher, transmettre</title>
+<meta name="claude:search" content="Site de l’Université Les Lumières à Kinshasa : formations, admissions, formulaire d’inscription, avis du public et contact WhatsApp. Un tableau de bord privé permet au propriétaire de lire les demandes." />
+<meta name="description" content="Université Les Lumières : cinq facultés, des formations de la licence au doctorat, une recherche reconnue et un campus ouvert sur le monde." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#fff;--bg2:#EAF2FF;--card:#fff;--navy:#0A2147;--blue:#1D4ED8;--blue-d:#1640B5;--ink:#0F1B33;--muted:#4A5A78;--line:#D9E3F3;--head:#0A2147;--on-blue:#fff;--sh:0 6px 20px rgba(10,33,71,.08);
+--f1:'Fraunces',Georgia,serif;--f2:'Plus Jakarta Sans',system-ui,sans-serif;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1426;--bg2:#101C36;--card:#142243;--navy:#07122A;--blue:#5B8DEF;--blue-d:#7FA6F5;--ink:#E7EEFB;--muted:#A9B8D4;--line:#25365C;--head:#E7EEFB;--on-blue:#07122A;--sh:0 6px 20px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B1426;--bg2:#101C36;--card:#142243;--navy:#07122A;--blue:#5B8DEF;--blue-d:#7FA6F5;--ink:#E7EEFB;--muted:#A9B8D4;--line:#25365C;--head:#E7EEFB;--on-blue:#07122A;--sh:0 6px 20px rgba(0,0,0,.35);color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--f2);overflow-x:hidden}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:var(--f1);color:var(--head);line-height:1.18;margin:0 0 .5em}
+p{margin:0 0 1em}a{color:var(--blue)}ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid #7FB2FF;outline-offset:2px}
+.wrap{width:min(1160px,100% - 2rem);margin-inline:auto}
+section{padding:3.5rem 0}
+.alt{background:var(--bg2)}
+h2{font-size:clamp(1.6rem,4.5vw,2.3rem)}
+.lead{color:var(--muted);max-width:42rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.65rem 1.3rem;border:2px solid transparent;border-radius:10px;font:600 .95rem var(--f2);text-decoration:none;cursor:pointer;background:var(--blue);color:var(--on-blue);transition:background .2s,transform .2s}
+.btn:hover{background:var(--blue-d);transform:translateY(-1px)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.7);color:#fff}.btn.ghost:hover{background:rgba(255,255,255,.14)}
+.btn.light{background:#fff;color:#0A2147}.btn.light:hover{background:#EAF2FF}
+.btn.line{background:transparent;color:var(--blue);border-color:var(--line)}.btn.line:hover{background:var(--bg2)}
+
+/* En-tête */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:72px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--head)}
+.brand svg{width:48px;height:48px;flex:none}
+.brand b{display:block;font:700 1.3rem var(--f1);line-height:1.1}.brand small{color:var(--muted);font-size:.78rem}
+nav.main{display:none}
+.menu-btn{width:46px;height:46px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--head);font-size:1.3rem;cursor:pointer}
+.drawer{border-top:1px solid var(--line);padding:.5rem 1rem 1.2rem;background:var(--bg)}
+.drawer a{display:block;padding:.9rem .4rem;border-bottom:1px solid var(--line);color:var(--head);font-weight:600;text-decoration:none}
+.drawer .btn{margin-top:1rem;width:100%}
+.theme{min-height:40px;min-width:40px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--head);cursor:pointer}
+.tools{display:flex;gap:.5rem;align-items:center}
+
+/* Héro */
+.hero{position:relative;padding:0;background:linear-gradient(120deg,#0A2147 35%,#1D4ED8);color:#fff;overflow:hidden}
+.hero svg.deco{position:absolute;right:-60px;bottom:0;width:min(560px,90%);opacity:.14}
+.hero .wrap{position:relative;padding:4rem 0 3.5rem}
+.hero h1{color:#fff;font-size:clamp(2.1rem,7.5vw,3.8rem);max-width:13em}
+.hero p{max-width:38rem;color:#DCE8FB;font-size:1.08rem}
+.cta{display:grid;gap:.7rem;margin:1.6rem 0 2rem}
+.finder{background:#fff;color:#0F1B33;border-radius:14px;padding:1rem;display:grid;gap:.7rem;box-shadow:0 12px 30px rgba(0,0,0,.25);max-width:760px}
+.finder label{font-weight:600;font-size:.88rem;color:#0A2147}
+select,input,textarea{width:100%;min-height:46px;padding:.6rem .8rem;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid #B9C9E4;border-radius:10px}
+.finder select{color:#0F1B33;background:#fff}
+select:focus,input:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(91,141,239,.3)}
+
+/* Chiffres */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.8rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem;box-shadow:var(--sh)}
+.stat b{display:block;font:700 2.2rem var(--f1);color:var(--blue)}.stat span{color:var(--muted);font-size:.92rem}
+
+/* Formations */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0}
+.tab{min-height:44px;padding:.4rem 1rem;border:1.5px solid var(--line);border-radius:99px;background:var(--card);color:var(--head);font:600 .92rem var(--f2);cursor:pointer}
+.tab[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.grid{display:grid;gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem;display:flex;flex-direction:column;box-shadow:var(--sh)}
+.card h3{font-size:1.2rem}.card p{color:var(--muted);font-size:.94rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 1rem}
+.chips li{background:var(--bg2);color:var(--head);font-size:.8rem;padding:.2rem .65rem;border-radius:99px}
+.card .more{margin-top:auto;font-weight:600;text-decoration:none}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--bg2);color:var(--blue);display:grid;place-items:center;margin-bottom:.9rem}.ico svg{width:24px;height:24px}
+
+/* Admissions : vraie séquence */
+.steps{display:grid;gap:1rem;margin-top:1.8rem;counter-reset:s}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.3rem 1.3rem 4.2rem;counter-increment:s}
+.step::before{content:counter(s);position:absolute;left:1.1rem;top:1.2rem;width:2.3rem;height:2.3rem;border-radius:50%;background:var(--blue);color:var(--on-blue);display:grid;place-items:center;font-weight:700}
+.step h3{font:700 1.05rem var(--f2);margin:0 0 .2rem}.step p{margin:0;color:var(--muted);font-size:.94rem}
+.dates{margin-top:1.5rem;background:linear-gradient(135deg,#0A2147,#1D4ED8);color:#fff;border-radius:16px;padding:1.4rem;display:grid;gap:.5rem}
+.dates h3{color:#fff;margin:0}.dates p{margin:0;color:#DCE8FB}
+
+/* Actualités */
+.news .meta{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted);margin-bottom:.6rem}
+.tag{background:var(--bg2);color:var(--blue);font-weight:600;padding:.05rem .6rem;border-radius:99px}
+
+/* Contact */
+.contact{display:grid;gap:2rem}
+form.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.4rem;box-shadow:var(--sh)}
+.row{margin-bottom:1rem}.row label{display:block;font-weight:600;font-size:.9rem;margin-bottom:.3rem;color:var(--head)}
+.two{display:grid;gap:1rem}
+.fb{font-weight:600;margin:.8rem 0 0;min-height:1.4em}.fb.ok{color:#14803F}.fb.err{color:#C2362B}
+dl.info{margin:1.4rem 0 0}dl.info div{padding:.7rem 0;border-bottom:1px solid var(--line)}dt{font-weight:600;color:var(--head)}dd{margin:0;color:var(--muted)}
+
+footer{background:var(--navy);color:#CFDDF5;padding:2.5rem 0 1.5rem}
+footer .cols{display:grid;gap:1.5rem}footer b{color:#fff}footer a{color:#CFDDF5}
+footer small{display:block;margin-top:1.5rem;border-top:1px solid rgba(255,255,255,.15);padding-top:1rem}
+
+@media(min-width:640px){.cta{display:flex}.stats{grid-template-columns:repeat(4,1fr)}.grid.c2,.grid.c3{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr 1fr}.finder{grid-template-columns:1fr 1fr auto;align-items:end}.finder .btn{height:46px}footer .cols{grid-template-columns:2fr 1fr 1fr}}
+@media(min-width:960px){section{padding:5rem 0}nav.main{display:flex;gap:.2rem}nav.main a{padding:.5rem .8rem;border-radius:8px;color:var(--head);font-weight:600;font-size:.94rem;text-decoration:none}nav.main a:hover{background:var(--bg2)}.menu-btn,.drawer{display:none!important}.grid.c3{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}.contact{grid-template-columns:1fr 1fr;gap:4rem}.dates{grid-template-columns:1fr auto;align-items:center;padding:1.8rem 2rem}.brand svg{width:56px;height:56px}.bar{min-height:84px}}
+.top-cta{display:none}
+/* Tablette (portrait) */
+@media(min-width:768px){section{padding:4.2rem 0}.hero .wrap{padding:5rem 0 4.5rem}.grid.c3{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}.contact{grid-template-columns:1fr 1fr;gap:2.5rem}.dates{grid-template-columns:1fr auto;align-items:center}.stat b{font-size:2.6rem}.menu-btn{width:48px;height:48px}}
+/* Ordinateur */
+@media(min-width:960px){.top-cta{display:inline-flex}}
+@media(min-width:1280px){.wrap{width:min(1240px,100% - 4rem)}.hero h1{font-size:4rem}}
+/* Petits téléphones */
+@media(max-width:380px){.brand small{display:none}.brand b{font-size:1.15rem}.brand svg{width:42px;height:42px}.step{padding:1.1rem 1rem 1.1rem 3.6rem}.step::before{left:.8rem}.tab{padding:.4rem .8rem;font-size:.86rem}.stat b{font-size:1.9rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.wa-fab{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:max(1rem,env(safe-area-inset-bottom,0px));z-index:55;display:inline-flex;align-items:center;gap:.5rem;min-height:52px;padding:.5rem 1.1rem;border-radius:99px;background:#0E7C3A;color:#fff;font:700 .95rem var(--f2);text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.3)}.wa-fab svg{width:24px;height:24px}
+.wa-fab span{display:none}@media(min-width:480px){.wa-fab span{display:inline}}
+.stars{color:#B45309;letter-spacing:.1em;font-size:1.05rem}.card small{color:var(--muted);display:block;margin:.3rem 0 .8rem}.card .btn{margin-top:.5rem;min-height:40px}
+.grid.c2{margin-top:1rem}h3.sub{margin-top:2rem}.in-box{margin-top:2rem}input[type=search]{max-width:420px}
+a[href^="tel"],a[href*="wa.me"]{overflow-wrap:anywhere}
+@media(max-width:380px){.wa-fab{padding:.5rem}}
+@media(min-width:640px){.grid.c2{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.grid.c2.big{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="bar">
+    <a href="#accueil" class="brand" aria-label="Les Lumières — Accueil">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#0A2147"/><path d="M8 38h32M12 38V24m8 14V24m8 14V24m8 14V24M8 24h32L24 11 8 24z" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="24" cy="19" r="2.4" fill="#8DB8FF"/></svg>
+      <span><b>Les Lumières</b><small>Université · depuis 1988</small></span>
+    </a>
+    <nav class="main" aria-label="Navigation principale"><a href="#formations">Formations</a><a href="#admissions">Admissions</a><a href="#recherche">Recherche</a><a href="#actualites">Actualités</a><a href="#avis">Avis</a><a href="#contact">Contact</a></nav>
+    <div class="tools">
+      <button class="theme" id="theme" type="button" aria-label="Changer de thème">◐</button>
+      <a class="btn top-cta" href="#admissions">Candidater</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </div>
+  <div class="drawer" id="drawer" hidden>
+    <a href="#formations">Formations</a><a href="#admissions">Admissions</a><a href="#recherche">Recherche</a><a href="#actualites">Actualités</a><a href="#avis">Avis</a><a href="#contact">Contact</a>
+    <a class="btn" href="#admissions">Candidater</a>
+  </div>
+</div></header>
+
+<main>
+<section class="hero" id="accueil">
+  <svg class="deco" viewBox="0 0 400 260" fill="none" stroke="#fff" stroke-width="3" aria-hidden="true"><path d="M20 250h360M50 250V110m60 140V110m60 140V110m60 140V110m60 140V110m60 140V110M20 110h360L200 20 20 110z"/></svg>
+  <div class="wrap">
+    <h1>Apprendre aujourd’hui, éclairer demain</h1>
+    <p>Cinq facultés, plus de 120 diplômes de la licence au doctorat et un campus où étudiants, chercheurs et entreprises travaillent côte à côte.</p>
+    <div class="cta"><a class="btn light" href="#admissions">Candidater pour 2027</a><a class="btn ghost" href="#formations">Parcourir les formations</a></div>
+    <form class="finder" id="finder" aria-label="Trouver une formation">
+      <div><label for="fNiv">Niveau</label><select id="fNiv"><option value="">Tous les niveaux</option><option>Licence</option><option>Master</option><option>Doctorat</option></select></div>
+      <div><label for="fDom">Domaine</label><select id="fDom"><option value="">Tous les domaines</option><option>Sciences</option><option>Droit</option><option>Santé</option><option>Lettres</option><option>Gestion</option></select></div>
+      <button class="btn" type="submit">Trouver</button>
+    </form>
+  </div>
+</section>
+
+<section aria-labelledby="hChiffres"><div class="wrap">
+  <h2 id="hChiffres">Les Lumières en chiffres</h2>
+  <p class="lead">Une université à taille humaine, ouverte sur l’international.</p>
+  <div class="stats">
+    <div class="stat"><b data-n="24500">24 500</b><span>Étudiants</span></div>
+    <div class="stat"><b data-n="1850">1 850</b><span>Enseignants-chercheurs</span></div>
+    <div class="stat"><b data-n="42">42</b><span>Laboratoires</span></div>
+    <div class="stat"><b data-n="95">95</b><span>Universités partenaires</span></div>
+  </div>
+</div></section>
+
+<section class="alt" id="formations" aria-labelledby="hForm"><div class="wrap">
+  <h2 id="hForm">Nos facultés et formations</h2>
+  <p class="lead">Choisissez un niveau pour afficher les parcours proposés.</p>
+  <div class="tabs" role="group" aria-label="Filtrer par niveau" id="tabs">
+    <button class="tab" type="button" aria-pressed="true" data-l="">Tous</button>
+    <button class="tab" type="button" aria-pressed="false" data-l="Licence">Licence</button>
+    <button class="tab" type="button" aria-pressed="false" data-l="Master">Master</button>
+    <button class="tab" type="button" aria-pressed="false" data-l="Doctorat">Doctorat</button>
+  </div>
+  <div class="grid c3" id="facs" aria-live="polite"></div>
+  <p class="lead" id="noRes" hidden>Aucune formation ne correspond à ce choix. Essayez un autre niveau ou domaine.</p>
+</div></section>
+
+<section id="admissions" aria-labelledby="hAdm"><div class="wrap">
+  <h2 id="hAdm">Candidater en trois étapes</h2>
+  <p class="lead">Les candidatures pour la rentrée 2027 se déposent en ligne, du 15 janvier au 31 mars.</p>
+  <ol class="steps" style="list-style:none;padding:0;margin:1.8rem 0 0">
+    <li class="step"><h3>Créer votre dossier</h3><p>Renseignez votre parcours, vos vœux et téléversez vos relevés de notes.</p></li>
+    <li class="step"><h3>Passer l’entretien</h3><p>Selon la formation, un entretien avec l’équipe pédagogique, en personne ou en visio.</p></li>
+    <li class="step"><h3>Confirmer votre place</h3><p>Réponse sous 4 semaines. Acceptez l’offre, puis finalisez votre inscription.</p></li>
+  </ol>
+  <div class="dates"><div><h3>Journée portes ouvertes</h3><p>Samedi 12 décembre 2026, de 9 h à 17 h. Entrée libre.</p></div><a class="btn light" href="#contact">Réserver ma venue</a></div>
+
+  <form class="box in-box" id="iform" novalidate><h3>Déposer ma demande d’inscription</h3>
+    <div class="two"><div class="row"><label for="in">Nom complet</label><input id="in" autocomplete="name" required /></div><div class="row"><label for="it">Téléphone</label><input id="it" type="tel" autocomplete="tel" required /></div></div>
+    <div class="two"><div class="row"><label for="ie">Email (facultatif)</label><input id="ie" type="email" autocomplete="email" /></div><div class="row"><label for="il">Niveau</label><select id="il"><option>Licence</option><option>Master</option><option>Doctorat</option></select></div></div>
+    <div class="row"><label for="ifa">Faculté souhaitée</label><select id="ifa"><option>Sciences et Technologies</option><option>Droit et Sciences politiques</option><option>Médecine et Santé</option><option>Lettres et Langues</option><option>Gestion et Management</option></select></div>
+    <div class="row"><label for="im">Votre question ou préoccupation</label><textarea id="im" rows="3"></textarea></div>
+    <button class="btn" style="width:100%" type="submit">Envoyer ma demande</button><p class="fb" id="ifb" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<section class="alt" id="recherche" aria-labelledby="hRech"><div class="wrap">
+  <h2 id="hRech">Une recherche qui compte</h2>
+  <p class="lead">Nos laboratoires travaillent sur les grands défis du moment et accueillent les étudiants dès le master.</p>
+  <div class="grid c3" style="margin-top:1.6rem">
+    <article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/></svg></span><h3>Transition énergétique</h3><p>Stockage de l’énergie, matériaux durables et modélisation du climat.</p></article>
+    <article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg></span><h3>Santé et société</h3><p>Prévention, santé publique et nouvelles thérapies avec le CHU partenaire.</p></article>
+    <article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg></span><h3>Numérique et IA</h3><p>Intelligence artificielle responsable, cybersécurité et données ouvertes.</p></article>
+  </div>
+</div></section>
+
+<section id="actualites" class="news" aria-labelledby="hNews"><div class="wrap">
+  <h2 id="hNews">Actualités du campus</h2>
+  <div class="grid c3" style="margin-top:1.4rem">
+    <article class="card"><div class="meta"><span class="tag">Recherche</span><time datetime="2026-11-24">24 novembre 2026</time></div><h3>Un prix européen pour le laboratoire de chimie verte</h3><p>L’équipe récompensée développe des batteries sans métaux rares.</p></article>
+    <article class="card"><div class="meta"><span class="tag">Vie étudiante</span><time datetime="2026-11-10">10 novembre 2026</time></div><h3>Ouverture de la nouvelle bibliothèque ouverte jusqu’à minuit</h3><p>600 places, salles de travail en groupe et espace dédié aux doctorants.</p></article>
+    <article class="card"><div class="meta"><span class="tag">International</span><time datetime="2026-10-28">28 octobre 2026</time></div><h3>Dix nouveaux accords d’échange pour 2027</h3><p>Canada, Japon, Maroc et Brésil rejoignent notre réseau de partenaires.</p></article>
+  </div>
+</div></section>
+
+<section class="alt" id="avis" aria-labelledby="hAvis"><div class="wrap">
+  <h2 id="hAvis">Avis et commentaires</h2>
+  <p class="lead">Étudiants, parents, visiteurs : partagez votre expérience avec l’université.</p>
+  <div class="grid c2 big" id="lAvis" aria-live="polite"></div>
+  <form class="box in-box" id="aform" novalidate><h3>Laisser un avis</h3>
+    <div class="two"><div class="row"><label for="an">Votre nom</label><input id="an" autocomplete="name" required /></div><div class="row"><label for="ar">Note</label><select id="ar"><option value="5">5 – Excellent</option><option value="4">4 – Très bien</option><option value="3">3 – Bien</option><option value="2">2 – Moyen</option><option value="1">1 – Décevant</option></select></div></div>
+    <div class="row"><label for="ac">Votre commentaire</label><textarea id="ac" rows="3" required></textarea></div>
+    <button class="btn" style="width:100%" type="submit">Publier mon avis</button><p class="fb" id="afb" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<section class="" id="contact" aria-labelledby="hCont"><div class="wrap contact">
+  <div>
+    <h2 id="hCont">Une question ? Écrivez-nous</h2>
+    <p class="lead">Le service des admissions répond sous deux jours ouvrés.</p>
+    <dl class="info"><div><dt>Adresse</dt><dd>Avenue Canal n°15, Q. Ndolo, C. Barumbu</dd></div><div><dt>Téléphone</dt><dd><a href="https://wa.me/243830824136" target="_blank" rel="noopener">0830 824 136</a> (WhatsApp)</dd></div><div><dt>Email</dt><dd><a href="mailto:kiakajonathan841@gmail.com">kiakajonathan841@gmail.com</a></dd></div><div><dt>Horaires</dt><dd>Du lundi au vendredi, de 9 h à 17 h</dd></div></dl>
+  </div>
+  <form class="box" id="cform" novalidate>
+    <div class="row"><label for="cn">Nom complet</label><input id="cn" autocomplete="name" required /></div>
+    <div class="two"><div class="row"><label for="ce">Adresse email</label><input id="ce" type="email" autocomplete="email" required /></div>
+    <div class="row"><label for="cs">Sujet</label><select id="cs"><option>Candidature</option><option>Portes ouvertes</option><option>Vie étudiante</option><option>Autre demande</option></select></div></div>
+    <div class="row"><label for="cm">Votre message</label><textarea id="cm" rows="4" required></textarea></div>
+    <button class="btn" style="width:100%" type="submit">Envoyer le message</button>
+    <p class="fb" id="cfb" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+<section class="alt" id="tableau" hidden aria-labelledby="hTab"><div class="wrap">
+  <h2 id="hTab">Tableau de bord privé</h2>
+  <p class="lead">Visible uniquement par vous, propriétaire du site.</p>
+  <div class="stats" id="kpi"></div>
+  <div class="row" style="margin-top:1.4rem"><label for="q">Rechercher (nom, téléphone, faculté…)</label><input id="q" type="search" /></div>
+  <h3 class="sub">Demandes d’inscription</h3><div class="grid c2 big" id="lIns"></div>
+  <h3 class="sub">Messages et préoccupations</h3><div class="grid c2 big" id="lMsg"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><b>Université Les Lumières</b><p style="margin:.4rem 0 0">Apprendre, chercher, transmettre depuis 1988.</p><p style="margin:.6rem 0 0">Avenue Canal n°15, Q. Ndolo, C. Barumbu<br /><a href="https://wa.me/243830824136" target="_blank" rel="noopener">0830 824 136 (WhatsApp)</a><br /><a href="mailto:kiakajonathan841@gmail.com">kiakajonathan841@gmail.com</a></p></div>
+    <div><b>Explorer</b><p style="margin:.4rem 0 0"><a href="#formations">Formations</a><br /><a href="#admissions">Admissions</a><br /><a href="#recherche">Recherche</a></p></div>
+    <div><b>Aide</b><p style="margin:.4rem 0 0"><a href="#contact">Contact</a><br /><a href="#actualites">Actualités</a><br /><a href="#avis">Avis</a><span id="adm" hidden><br /><a href="#tableau">Tableau de bord</a></span></p></div>
+  </div>
+  <small>© 2026 Université Les Lumières. Tous droits réservés.</small>
+</div></footer>
+
+<a class="wa-fab" href="https://wa.me/243830824136" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp au 0830 824 136"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.5L3 21z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-.8.7a4 4 0 0 1-2-2l.7-.8-1-2L9 9.5z"/></svg><span>WhatsApp</span></a>
+<script>
+(function(){
+  'use strict';
+  var $=function(s){return document.querySelector(s)};
+  var F=[
+    {n:'Faculté des Sciences et Technologies',d:'Sciences',l:['Licence','Master','Doctorat'],t:['Mathématiques','Informatique','Physique-chimie'],p:'Des bases solides, des laboratoires équipés et des projets avec les entreprises.',i:'M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3'},
+    {n:'Faculté de Droit et Sciences politiques',d:'Droit',l:['Licence','Master','Doctorat'],t:['Droit privé','Droit public','Relations internationales'],p:'Un enseignement exigeant, des cliniques juridiques et des concours de plaidoirie.',i:'M12 3v18M5 7h14M5 7l-3 7a3 3 0 006 0L5 7zm14 0l-3 7a3 3 0 006 0l-3-7z'},
+    {n:'Faculté de Médecine et Santé',d:'Santé',l:['Licence','Master','Doctorat'],t:['Sciences infirmières','Pharmacie','Santé publique'],p:'Formation en lien direct avec le CHU, dès les premiers stages.',i:'M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z'},
+    {n:'Faculté des Lettres et Langues',d:'Lettres',l:['Licence','Master'],t:['Lettres modernes','Langues étrangères','Histoire'],p:'Esprit critique, écriture et maîtrise de plusieurs langues vivantes.',i:'M4 19.5A2.5 2.5 0 016.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z'},
+    {n:'École de Gestion et Management',d:'Gestion',l:['Licence','Master'],t:['Finance','Marketing','Entrepreneuriat'],p:'Alternance, incubateur étudiant et stage à l’international dès le master.',i:'M4 20V10m6 10V4m6 16v-7m6 7H2'}
+  ];
+  var lvl='',dom='';
+  function draw(){
+    var r=F.filter(function(f){return(!lvl||f.l.indexOf(lvl)>-1)&&(!dom||f.d===dom)});
+    $('#facs').innerHTML=r.map(function(f){return'<article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+f.i+'"/></svg></span><h3>'+f.n+'</h3><p>'+f.p+'</p><ul class="chips">'+f.t.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><a class="more" href="#contact">Demander la brochure</a></article>'}).join('');
+    $('#noRes').hidden=r.length>0;
+  }
+  draw();
+  $('#tabs').addEventListener('click',function(e){
+    var b=e.target.closest('.tab');if(!b)return;
+    lvl=b.dataset.l;$('#fNiv').value=lvl;
+    Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(t){t.setAttribute('aria-pressed',t===b)});draw();
+  });
+  $('#finder').addEventListener('submit',function(e){
+    e.preventDefault();lvl=$('#fNiv').value;dom=$('#fDom').value;
+    Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(t){t.setAttribute('aria-pressed',t.dataset.l===lvl)});
+    draw();$('#formations').scrollIntoView({behavior:'smooth'});
+  });
+
+  var mb=$('#menuBtn'),dr=$('#drawer');
+  mb.addEventListener('click',function(){var o=dr.hidden;dr.hidden=!o;mb.setAttribute('aria-expanded',o);mb.textContent=o?'✕':'☰'});
+  dr.addEventListener('click',function(e){if(e.target.tagName==='A'){dr.hidden=true;mb.setAttribute('aria-expanded',false);mb.textContent='☰'}});
+
+  $('#theme').addEventListener('click',function(){
+    var d=document.documentElement,cur=d.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+    d.dataset.theme=cur==='dark'?'light':'dark';
+  });
+
+  $('#cform').addEventListener('submit',function(e){
+    e.preventDefault();var fb=$('#cfb'),n=$('#cn'),m=$('#cm'),em=$('#ce');
+    var bad=!n.value.trim()?n:(!em.checkValidity()||!em.value?em:(!m.value.trim()?m:null));
+    if(bad){fb.className='fb err';fb.textContent=bad===em?'Indiquez une adresse email valide.':'Merci de remplir ce champ : '+(bad===n?'nom complet.':'votre message.');bad.focus();return}
+    send('messages',{nom:n.value.trim(),email:em.value.trim(),sujet:$('#cs').value,message:m.value.trim(),date:new Date().toISOString()},fb,this,'Message – '+n.value.trim()+' – '+$('#cs').value+' – '+m.value.trim(),'Merci, votre message est bien parti. Nous vous répondons sous deux jours ouvrés.');
+  });
+
+
+  var db=null,uid=null,usr=null,WA='https://wa.me/243830824136';
+  function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+  function waNum(t){t=String(t).replace(/\D/g,'');return t[0]==='0'?'243'+t.slice(1):t}
+  function save(col,d){if(!db||!uid)return Promise.resolve(false);return db.collection(col).doc(uid).set(d).then(function(){return true},function(){return false})}
+  function send(col,d,fb,form,txt,ok){
+    save(col,d).then(function(done){
+      form.reset();fb.className='fb ok';fb.textContent='';
+      if(done){fb.textContent=ok;return}
+      fb.textContent='Votre demande est prête. ';
+      var a=mk('a','','Envoyez-la par WhatsApp pour la finaliser');a.href=WA+'?text='+encodeURIComponent(txt);a.target='_blank';a.rel='noopener';fb.appendChild(a);
+    });
+  }
+  function need(f){var b=null;f.forEach(function(x){if(!b&&!x.value.trim())b=x});return b}
+  $('#iform').addEventListener('submit',function(e){
+    e.preventDefault();var f=this,fb=$('#ifb'),n=$('#in'),t=$('#it'),b=need([n,t]);
+    if(b){fb.className='fb err';fb.textContent='Merci de remplir : '+(b===n?'nom complet.':'téléphone.');b.focus();return}
+    var d={nom:n.value.trim(),tel:t.value.trim(),email:$('#ie').value.trim(),niveau:$('#il').value,faculte:$('#ifa').value,message:$('#im').value.trim(),date:new Date().toISOString()};
+    send('inscriptions',d,fb,f,'Inscription – '+d.nom+' – '+d.tel+' – '+d.niveau+' – '+d.faculte+(d.message?' – '+d.message:''),'Merci, votre demande est bien reçue. Nous vous recontactons très vite.');
+  });
+  $('#aform').addEventListener('submit',function(e){
+    e.preventDefault();var f=this,fb=$('#afb'),n=$('#an'),c=$('#ac'),b=need([n,c]);
+    if(b){fb.className='fb err';fb.textContent='Merci de remplir : '+(b===n?'votre nom.':'votre commentaire.');b.focus();return}
+    save('avis',{nom:n.value.trim(),note:+$('#ar').value,message:c.value.trim(),date:new Date().toISOString()}).then(function(ok){
+      fb.className=ok?'fb ok':'fb err';fb.textContent=ok?'Merci pour votre avis !':'Impossible de publier votre avis pour le moment. Écrivez-nous sur WhatsApp.';if(ok)f.reset();
+    });
+  });
+  var isAdm=false,A=[],D={ins:[],msg:[]};
+  function drawAvis(){
+    var box=$('#lAvis');box.textContent='';
+    if(!A.length){box.appendChild(mk('p','lead','Soyez le premier à laisser un avis.'));return}
+    A.forEach(function(r){var d=r.d,c=mk('article','card');
+      c.appendChild(mk('div','stars',new Array((+d.note||0)+1).join('★')+new Array(6-(+d.note||0)).join('☆')));
+      c.appendChild(mk('h3','',d.nom||'Anonyme'));c.appendChild(mk('p','',d.message||''));
+      c.appendChild(mk('small','',new Date(d.date).toLocaleDateString('fr-FR')));
+      if(isAdm){var b=mk('button','btn line','Supprimer');b.type='button';b.onclick=function(){if(b.dataset.s){db.collection('avis').doc(r.id).delete()}else{b.dataset.s=1;b.textContent='Confirmer la suppression'}};c.appendChild(b)}
+      box.appendChild(c)});
+  }
+  function drawAdmin(){
+    var q=$('#q').value.toLowerCase();
+    $('#kpi').textContent='';
+    [['Inscriptions',D.ins.length],['Messages',D.msg.length]].forEach(function(k){var s=mk('div','stat');s.appendChild(mk('b','',k[1]));s.appendChild(mk('span','',k[0]));$('#kpi').appendChild(s)});
+    [['ins','#lIns','inscriptions'],['msg','#lMsg','messages']].forEach(function(k){
+      var box=$(k[1]);box.textContent='';
+      var rows=D[k[0]].filter(function(r){return !q||JSON.stringify(r.d).toLowerCase().indexOf(q)>-1});
+      if(!rows.length){box.appendChild(mk('p','lead','Rien pour le moment.'));return}
+      rows.forEach(function(r){var d=r.d,c=mk('article','card');
+        c.appendChild(mk('h3','',d.nom||'Sans nom'));
+        c.appendChild(mk('p','',[d.tel,d.email,d.niveau,d.faculte,d.sujet].filter(Boolean).join(' · ')));
+        c.appendChild(mk('p','',d.message||'—'));c.appendChild(mk('small','',new Date(d.date).toLocaleString('fr-FR')));
+        if(d.tel){var a=mk('a','btn','Répondre sur WhatsApp');a.href='https://wa.me/'+waNum(d.tel);a.target='_blank';a.rel='noopener';c.appendChild(a)}
+        box.appendChild(c)});
+    });
+  }
+  function rows(s){return s.docs.map(function(x){return{id:x.id,d:x.data()}})}
+  $('#q').addEventListener('input',drawAdmin);
+  drawAvis();
+  (async function(){
+    try{
+      if(!window.claude||!claude.use)return;
+      usr=await claude.use('user');db=await claude.use('db');
+      if(!db)return;if(usr)uid=await usr.id();
+      isAdm=!!usr&&await usr.isOwner();
+      db.collection('avis').orderBy('date','desc').limit(30).onSnapshot(function(s){A=rows(s);drawAvis()},function(){});
+      if(isAdm){$('#tableau').hidden=false;$('#adm').hidden=false;
+        db.collection('inscriptions').orderBy('date','desc').onSnapshot(function(s){D.ins=rows(s);drawAdmin()},function(){});
+        db.collection('messages').orderBy('date','desc').onSnapshot(function(s){D.msg=rows(s);drawAdmin()},function(){});}
+    }catch(x){}
+  })();
+
+  var nums=document.querySelectorAll('[data-n]');
+  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){
+      if(!x.isIntersecting)return;io.unobserve(x.target);
+      var el=x.target,t=+el.dataset.n,s=null;
+      requestAnimationFrame(function f(ts){s=s||ts;var p=Math.min((ts-s)/1200,1);el.textContent=Math.round(t*(1-Math.pow(1-p,3))).toLocaleString('fr-FR');if(p<1)requestAnimationFrame(f)});
+    })},{threshold:.5});
+    Array.prototype.forEach.call(nums,function(n){io.observe(n)});
+  }
+})();
+</script>
+</body>
+</html>
